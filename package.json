@@ -1,0 +1,26 @@
+{
+  "name": "dsh-workbuddy-pill",
+  "version": "1.0.0",
+  "description": "WorkBuddy 分账号积分胶囊与选号：在输入框模型选择器旁显示当前(或所选)账号的积分余额，并可切换优先调用的 WorkBuddy 账号；不自持凭据、不刷新令牌。",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "license": "MIT"
+}
